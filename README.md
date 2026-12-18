@@ -286,9 +286,9 @@ END
 | Role | Name | Department & Institution | Email |
 | :--- | :--- | :--- | :--- |
 | **Mentor / Guide** | **Dr. Anitha Julian** | Dept. of Computer Science and Engineering, Saveetha Engineering College, Chennai, India | `anithajulian@saveetha.ac.in` |
-| **Author** | **Mohanram Gunasekar** | Dept. of Artificial Intelligence and Machine Learning, Saveetha Engineering College, Chennai, India | `212223240095@saveetha.ac.in` |
-| **Author** | **Roop Sagar S L** | Dept. of Artificial Intelligence and Machine Learning, Saveetha Engineering College, Chennai, India | `212223040175@saveetha.ac.in` |
-| **Author** | **Pagadala Mithun Kalayan** | Dept. of Artificial Intelligence and Machine Learning, Saveetha Engineering College, Chennai, India | `212223040142@saveetha.ac.in` |
+| **Author** | **Mohanram Gunasekar** | Dept. of Artificial Intelligence and Machine Learning, Saveetha Engineering College, Chennai, India | `mokiguna@gmail.com` |
+| **Author** | **Roop Sagar S L** | Dept. of Artificial Intelligence and Machine Learning, Saveetha Engineering College, Chennai, India | `roop46199@gmail.com` |
+| **Author** | **Pagadala Mithun Kalayan** | Dept. of Artificial Intelligence and Machine Learning, Saveetha Engineering College, Chennai, India | `mithunkalyan23@gmail.com` |
 
 ---
 
